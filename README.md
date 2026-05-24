@@ -7,7 +7,7 @@
 ## Project Overview
 This project focuses on analyzing Zepto sales data and predicting total revenue using Machine Learning.
 
-The objective of this project is to understand sales patterns across different cities and products, identify factors affecting revenue, and build a predictive model using Linear Regression.
+The objective of this project is to understand sales patterns across different cities and products, identify factors affecting revenue, and build a predictive model using RANDOM FOREST.
 
 ---
 
